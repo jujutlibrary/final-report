@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사회 ON 독서 ON</title>
+    <!-- Google Fonts for a cute look -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nanum+Pen+Script&family=Jua&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            /* Cute Pastel Palette */
+            --bg-color: #fdf6e3;
+            /* Soft cream background */
+            --primary-color: #ff8e72;
+            /* Salmon pink */
+            --secondary-color: #6ebbff;
+            /* Soft blue */
+            --accent-color: #ffcc5c;
+            /* Soft yellow */
+            --text-color: #5d4037;
+            /* Brown text for softness */
+            --card-bg: #ffffff;
+            --hover-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+            --button-color: #96ceb4;
+            /* sage green */
+        }
+
+        body {
+            font-family: 'Jua', sans-serif;
+            /* Cute, rounded font */
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            background-image: radial-gradient(#ffe4e1 20%, transparent 20%),
+                radial-gradient(#e0f7fa 20%, transparent 20%);
+            background-size: 50px 50px;
+            background-position: 0 0, 25px 25px;
+        }
+
+        header {
+            text-align: center;
+            margin-top: 3rem;
+            margin-bottom: 2rem;
+            animation: bounceIn 1s;
+        }
+
+        h1 {
+            font-family: 'Gaegu', cursive;
+            font-size: 4rem;
+            color: var(--primary-color);
+            margin: 0;
+            text-shadow: 3px 3px 0px #fff, 5px 5px 0px rgba(0, 0, 0, 0.1);
+        }
+
+        p.subtitle {
+            font-family: 'Nanum Pen Script', cursive;
+            font-size: 1.8rem;
+            color: #8d6e63;
+            margin-top: 10px;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            width: 90%;
+            max-width: 1200px;
+            padding: 2rem;
+        }
+
+        .menu-card {
+            background-color: var(--card-bg);
+            border-radius: 30px;
+            /* Super rounded corners */
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            /* Bouncy hover */
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 280px;
+            border: 4px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Distinct border colors for each card */
+        .menu-card:nth-child(1) {
+            border-color: #ffe0b2;
+        }
+
+        .menu-card:nth-child(2) {
+            border-color: #b3e5fc;
+        }
+
+        .menu-card:nth-child(3) {
+            border-color: #dcedc8;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-card:hover .icon {
+            transform: rotate(10deg) scale(1.2);
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .card-title.strategy {
+            color: #f57c00;
+        }
+
+        .card-title.map {
+            color: #0288d1;
+        }
+
+        .card-title.ai {
+            color: #558b2f;
+        }
+
+        .card-desc {
+            font-family: 'Nanum Pen Script', cursive;
+            font-size: 1.4rem;
+            color: #795548;
+            line-height: 1.3;
+        }
+
+        .decoration {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.6;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .d1 {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .d2 {
+            top: 20%;
+            right: 15%;
+            animation-delay: 1s;
+        }
+
+        .d3 {
+            bottom: 15%;
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+
+            70% {
+                transform: scale(0.9);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 3rem;
+            }
+
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="decoration d1">🎈</div>
+    <div class="decoration d2">✨</div>
+    <div class="decoration d3">☁️</div>
+
+    <header>
+        <h1>사회 ON 독서 ON</h1>
+        <p class="subtitle">사회와 독서의 즐거운 만남! 🎠</p>
+    </header>
+
+    <div class="menu-container">
+        <!-- Menu 1 -->
+        <a href="reading%20strategy.html" class="menu-card">
+            <div class="icon">📚</div>
+            <div class="card-title strategy">독서 전략</div>
+            <div class="card-desc">독서 전략 소개 및<br>활동지를 만나보세요!</div>
+        </a>
+
+        <!-- Menu 2 -->
+        <a href="mapping_graph.html" class="menu-card">
+            <div class="icon">🎡</div>
+            <div class="card-title map">맵핑 그래프</div>
+            <div class="card-desc">맵핑 시각화 그래프로<br>구조를 파악해요!</div>
+        </a>
+
+        <!-- Menu 3 -->
+        <a href="reading_plan.html" class="menu-card">
+            <div class="icon">🤖</div>
+            <div class="card-title ai">AI 어시스턴트</div>
+            <div class="card-desc">AI 기반 융합수업<br>설계 도우미예요!</div>
+        </a>
+    </div>
+
+</body>
+
+</html>
